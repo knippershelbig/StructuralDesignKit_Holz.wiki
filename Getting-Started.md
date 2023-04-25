@@ -6,9 +6,8 @@
 
 **2. Open Excel and go to option:**
 
-<img src="https://user-images.githubusercontent.com/43774443/234269649-95cf0fe1-5513-4f1e-97b7-d8fc69cb45e7.png" width="400px">
- 
-<img src="https://user-images.githubusercontent.com/43774443/234269962-8214d09d-7dfe-49e0-9052-436a1985bb5d.png" width="400px">
+<p><img src="https://user-images.githubusercontent.com/43774443/234269649-95cf0fe1-5513-4f1e-97b7-d8fc69cb45e7.png" width="400px"></p>
+<p><img src="https://user-images.githubusercontent.com/43774443/234269962-8214d09d-7dfe-49e0-9052-436a1985bb5d.png" width="400px"></p>
 
 
 **3. Go to Add-ins:**
@@ -30,4 +29,7 @@
 
 **6. Use the SDK either with the formulas or with the embedded tab:**
 
-<img src="https://user-images.githubusercontent.com/43774443/234271199-2124bb90-f060-4ccd-baac-da1c713cdc9e.png" width="600px">
+
+<p><img src="https://user-images.githubusercontent.com/43774443/234271199-2124bb90-f060-4ccd-baac-da1c713cdc9e.png" width="600px"></p>
+<p><img src="https://user-images.githubusercontent.com/43774443/234279448-ab06318e-1957-4f30-99c6-15ffa39c6005.gif" width="400px"></p>
+
