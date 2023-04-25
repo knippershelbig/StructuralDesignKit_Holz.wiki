@@ -1,3 +1,4 @@
-Welcome to the StructuralDesignKit_Holz wiki!
+# Welcome to the StructuralDesignKit_Holz wiki!
 
-Getting started
+
+[Getting Started](https://github.com/knippershelbig/StructuralDesignKit_Holz/wiki/Getting-Started)
